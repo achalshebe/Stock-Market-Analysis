@@ -18,6 +18,10 @@ This project focuses on analyzing the historical stock market data of Hindustan 
 - Power BI Dashboard (.pbix)
 - Historical Stock Dataset (.csv)
 - Dashboard Screenshot (.png)
+- 
+## Dashboard Preview
+
+![Stock Market Dashboard](Dashboard_Screenshot.png)
 
 ## Key Learning
 This project helped me understand data analysis, stock market trends, and interactive dashboard creation using Power BI.
